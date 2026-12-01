@@ -1,0 +1,5 @@
+﻿Zdający: Paweł Maciuszonek, PESEL 00000000000
+System operacyjny: Windows 11
+Środowiska programistyczne: Visual Studio Code, Android Studio
+Języki programowania: Python 3.13 (konsola), Java + XML (mobilna)
+Emulator: Pixel 5 API 34 (emulator Android Studio)
